@@ -1,6 +1,7 @@
 {
   "versionCode": 2,
   "versionName": "1.1.0",
-  "apkUrl": "https://github.com/ghjkkk22/chatterx-update-server/releases/download/v1.1.0/app-arm64-v8a-release.apk",
-  "releaseNotes": "التحديث الجديد لتطبيق ChatterX مع ميزات وتحسينات جديدة"
+  "apkUrlArm32": "https://github.com/ghjkkk22/chatterx-update-server/releases/download/v1.1.0/app-armeabi-v7a-release.apk",
+  "apkUrlArm64": "https://github.com/ghjkkk22/chatterx-update-server/releases/download/v1.1.0/app-arm64-v8a-release.apk",
+  "releaseNotes": "إضافة ميزات جديدة وتنسيق الدردشة"
 }
