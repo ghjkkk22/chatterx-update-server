@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrlArm32": "https://github.com/ghjkkk22/chatterx-update-server/releases/download/v1.2.0/app-armeabi-v7a-release.apk",
-  "apkUrlArm64": "https://github.com/ghjkkk22/chatterx-update-server/releases/download/v1.2.0/app-arm64-v8a-release.apk",
-  "releaseNotes": "إضافة ميزات جديدة وتنسيق الدردشة"
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkUrlArm32": "https://github.com/ghjkkk22/chatterx-update-server/releases/download/v1.3.0/app-armeabi-v7a-release.apk",
+  "apkUrlArm64": "https://github.com/ghjkkk22/chatterx-update-server/releases/download/v1.3.0/app-arm64-v8a-release.apk",
+  "releaseNotes": "اضافة تحسينات وحل بعض المشاكل"
 }
