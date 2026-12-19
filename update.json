@@ -1,6 +1,6 @@
 {
   "versionCode": 9,
-  "versionName": "1.5.0",
+  "versionName": "1.6.0",
   "apkUrlArm32": "https://github.com/ghjkkk22/chatterx-update-server/releases/download/v1.6.0/app-armeabi-v7a-release.apk",
   "apkUrlArm64": "https://github.com/ghjkkk22/chatterx-update-server/releases/download/v1.6.0/app-arm64-v8a-release.apk",
   "releaseNotes": "اضافة تحسينات في المجموعات وحل بعض المشاكل"
